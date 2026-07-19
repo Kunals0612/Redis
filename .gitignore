@@ -1,0 +1,8 @@
+# example for a .NET + node project
+cat > .gitignore <<'EOF'
+bin/
+obj/
+node_modules/
+.env
+*.user
+EOF
